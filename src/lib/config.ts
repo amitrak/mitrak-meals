@@ -1,7 +1,7 @@
 export const APP_NAME = import.meta.env.VITE_APP_NAME || 'Hearth';
 
 export const REPO_URL =
-  import.meta.env.VITE_REPO_URL || 'https://github.com/amitrak/hearth-meals';
+  import.meta.env.VITE_REPO_URL || 'https://github.com/amitrak/mitrak-meals';
 
 export const SMS_RECIPIENT_NAME = import.meta.env.VITE_SMS_RECIPIENT_NAME || '';
 export const SMS_RECIPIENT_PHONE = import.meta.env.VITE_SMS_RECIPIENT_PHONE || '';

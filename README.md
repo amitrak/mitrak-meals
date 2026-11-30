@@ -21,8 +21,8 @@ No subscriptions, no database servers to maintain, and your family's recipes and
 ## Try It Locally (Zero Setup)
 
 ```bash
-git clone https://github.com/amitrak/hearth-meals.git
-cd hearth-meals
+git clone https://github.com/amitrak/mitrak-meals.git
+cd mitrak-meals
 npm install
 npm run dev
 ```
@@ -79,7 +79,7 @@ Open your deployed URL on iPhone (Safari → Share → **Add to Home Screen**) o
 Want to host a read-only / browser-only demo like the live preview?
 
 ```bash
-VITE_DEMO_MODE=true VITE_REPO_URL=https://github.com/amitrak/hearth-meals npm run build
+VITE_DEMO_MODE=true VITE_REPO_URL=https://github.com/amitrak/mitrak-meals npm run build
 ```
 
 Deploy the `dist/` folder anywhere (Cloudflare Pages, Netlify, GitHub Pages, Vercel). You can also trigger Demo Mode on any deployment by appending `?demo=1` to the URL.

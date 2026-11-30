@@ -2,7 +2,7 @@
 
 A mobile-first weekly dinner planner, pantry tracker, and consolidated grocery list backed by **Google Sheets** and accelerated to **~20ms** with a **Cloudflare Workers** edge Stale-While-Revalidate cache.
 
-- **[Try the Live Interactive Demo →](https://mitrak-meals-demo.pages.dev)** *(no sign-in required; edits stay in your browser)*
+- **[Try the Live Interactive Demo →](https://mitrak-meals-demo.andrewmitrak.workers.dev)** *(no sign-in required; edits stay in your browser)*
 
 No subscriptions, no database servers to maintain, and your family's recipes and pantry live in a Google Sheet you own.
 

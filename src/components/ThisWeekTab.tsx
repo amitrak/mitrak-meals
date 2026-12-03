@@ -14,7 +14,7 @@ import {
   Trash2,
 } from 'lucide-react';
 import type { PantryItem, Recipe, WeeklySlot } from '../types';
-import { formatMealUtilityLine, getProteinSwapOptions } from '../lib/shopping';
+import { formatMealUtilityLine, getProteinSwapOptions, isComfortRecipe } from '../lib/shopping';
 
 const SwapDinnerModal = lazy(() =>
   import('./SwapDinnerModal').then((m) => ({ default: m.SwapDinnerModal }))
@@ -254,6 +254,7 @@ export function ThisWeekTab({
               </h2>
               <div className="meal-meta">
                 <span>{formatMealUtilityLine(recipe)}</span>
+                {isComfortRecipe(recipe) && <span className="badge badge-coral">Comfort Food</span>}
                 {slot.proteinOverride && (
                   <span className="badge badge-green">Protein: {slot.proteinOverride}</span>
                 )}

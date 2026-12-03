@@ -23,6 +23,7 @@ import {
   buildPantryIndex,
   formatMealUtilityLine,
   getRecipePantryMatch,
+  isComfortRecipe,
   isExtraHealthyRecipe,
   isKidFriendlyRecipe,
   isVegetarianRecipe,
@@ -292,6 +293,7 @@ export function RecipesSettingsTab({
         {filtered.map((recipe) => {
           const starred = Boolean(favorites[recipe.id]);
           const inWeek = inWeekIds.has(recipe.id);
+          const comfort = isComfortRecipe(recipe);
           const extraHealthy = isExtraHealthyRecipe(recipe);
           const kidFriendly = isKidFriendlyRecipe(recipe);
           const vegetarian = isVegetarianRecipe(recipe);
@@ -314,6 +316,14 @@ export function RecipesSettingsTab({
                     <span className="meal-slot-badge" style={{ position: 'static' }}>
                       {recipe.cuisine}
                     </span>
+                    {comfort && (
+                      <span
+                        className="meal-slot-badge"
+                        style={{ position: 'static', background: 'rgba(180, 62, 42, 0.92)', color: '#fff' }}
+                      >
+                        Comfort Food
+                      </span>
+                    )}
                     {kidFriendly && (
                       <span
                         className="meal-slot-badge"
@@ -486,6 +496,7 @@ export function RecipesSettingsTab({
                       {inWeek ? <Check size={13} /> : <CalendarPlus size={13} />}
                       {inWeek ? 'In Week' : 'Add to Week'}
                     </button>
+                    {comfort && <span className="badge badge-coral">Comfort Food</span>}
                     {kidFriendly && <span className="badge badge-amber">Kid-Friendly</span>}
                     {vegetarian && <span className="badge badge-green">Vegetarian</span>}
                     {!vegetarian && extraHealthy && <span className="badge badge-green">Extra Healthy</span>}

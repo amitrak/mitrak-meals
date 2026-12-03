@@ -493,10 +493,17 @@ export function getRecipePantryMatch(
  * (plant-based, beans/lentils/chickpeas, leafy greens, cruciferous veggies, farro, sweet potato,
  * delicata squash — excluding sweet glazes, breading, or heavier comfort sauces).
  */
+export function isComfortRecipe(recipe: Recipe): boolean {
+  const notes = (recipe.dietaryNotes || '').toLowerCase();
+  return notes.includes('comfort') || notes.includes('indulgent') || notes.includes('not healthy');
+}
+
 export function isExtraHealthyRecipe(recipe: Recipe): boolean {
   const title = (recipe.title || '').toLowerCase();
   const notes = (recipe.dietaryNotes || '').toLowerCase();
   const ingText = recipe.ingredients.map((i) => i.name.toLowerCase()).join(' ');
+
+  if (isComfortRecipe(recipe)) return false;
 
   // Exclude sweeter glazes, breaded/crispy, creamy pan sauces, or refined rice-cake/noodle comfort dishes
   if (

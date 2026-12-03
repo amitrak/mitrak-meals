@@ -12,7 +12,7 @@ No subscriptions, no database servers to maintain, and your family's recipes and
 
 - **3-Week Meal Planning** — Plan *This Week*, *Next Week*, and *In 2 Weeks*; lock individual dinners (or the whole week) so ordered meals never get accidentally scrambled; undo toast on swaps/removals.
 - **Smart Consolidated Shop List** — Automatically merges ingredients across your planned dinners, subtracts what's already in your Pantry, supports split-week orders (Dinners 1–2 vs. 3–4), remembers preferred Amazon ASINs for 1-tap multi-item cart adds, and includes a multi-select SMS text builder.
-- **44 Built-In Recipes + Cooking Mode** — Filter by Kid-Friendly, Vegetarian, Extra Healthy, Favorites, Fewest-to-Buy, or Cuisine; hide/archive recipes you don't like; scale servings on the fly; swap proteins where applicable; track *times cooked*, *last cooked date*, star ratings, and cooking notes.
+- **Built-In Recipe Library (including Budget Bytes Favorites) + Cooking Mode** — Filter by Kid-Friendly, Vegetarian, Extra Healthy, Favorites, Fewest-to-Buy, or Cuisine; clearly marked **Comfort Food** badges for richer dishes; hide/archive recipes you don't like; scale servings on the fly; swap proteins where applicable; track *times cooked*, *last cooked date*, star ratings, and cooking notes.
 - **Pantry Inventory** — Toggle staples on/off from your phone with instant sync back to Google Sheets.
 - **Lightning Fast PWA** — `< 290 KB` total initial page transfer (HTML + JS + CSS + API + 4 WebP hero photos), `~20ms` edge-cached API reads, offline-friendly service worker, and iOS/Android *Add to Home Screen* support.
 

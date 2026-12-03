@@ -4,6 +4,7 @@ import type { PantryItem, Recipe, WeeklySlot } from '../types';
 import {
   buildPantryIndex,
   getRecipePantryMatch,
+  isComfortRecipe,
   isExtraHealthyRecipe,
   isKidFriendlyRecipe,
   isVegetarianRecipe,
@@ -173,6 +174,7 @@ export function SwapDinnerModal({
             const isCurrent = typeof pickerMode === 'number' && weeklyPlan[pickerMode]?.recipeId === r.id;
             const alreadyInWeek = weeklyPlan.some((s, i) => i !== pickerMode && s.recipeId === r.id);
             const starred = Boolean(favorites[r.id]);
+            const comfort = isComfortRecipe(r);
             const extraHealthy = isExtraHealthyRecipe(r);
             const kidFriendly = isKidFriendlyRecipe(r);
             const vegetarian = isVegetarianRecipe(r);
@@ -227,6 +229,7 @@ export function SwapDinnerModal({
                     {r.cuisine} · {r.activeMin}m active / {r.totalMin}m total
                   </div>
                   <div style={{ display: 'flex', gap: 5, flexWrap: 'wrap', marginTop: 5 }}>
+                    {comfort && <span className="badge badge-coral">Comfort Food</span>}
                     {kidFriendly && <span className="badge badge-amber">Kid-Friendly</span>}
                     {vegetarian && <span className="badge badge-green">Vegetarian</span>}
                     {extraHealthy && !vegetarian && <span className="badge badge-green">Extra Healthy</span>}

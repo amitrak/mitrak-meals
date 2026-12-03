@@ -60,7 +60,7 @@ const STORAGE_KEYS = {
   extras: 'hearth_extras_v1',
   checked: 'hearth_checked_v1',
   overrides: 'hearth_overrides_v1',
-  cache: 'hearth_db_cache_v1',
+  cache: 'hearth_db_cache_v2',
   favorites: 'hearth_favorites_v1',
   hidden: 'hearth_hidden_v1',
   upcoming: 'hearth_upcoming_weeks_v1',
